@@ -542,37 +542,6 @@
       "url": "https://www.astop.co.jp/zone/en/caselist/A19.html"
     },
     {
-      "id": "A-20",
-      "code": "A20",
-      "number": 20,
-      "letter": "A",
-      "date": "2026-08-18",
-      "categories": [
-        "FIGURES",
-        "CHARACTER GOODS",
-        "FIGURES",
-        "IDOL GOODS",
-        "MINIATURE CAR",
-        "Others",
-        "SOFT VYNIL FIGURE",
-        "STUFFED TOYS",
-        "Trading Card Game/TCG",
-        "VIDEO GAME CONSOLE/VIDEO GAME SOFTWARE",
-        "フィギュア"
-      ],
-      "tags": [
-        "Gill"
-      ],
-      "title": "Gil",
-      "caption": "Alina Banpresto figure, Luminasta \"Chonmageya\"",
-      "images": [
-        "https://astop-webapp.sakura.ne.jp/image/css/2/A20/20260817-16180206a82b5aae0c6b.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/A20/20260817-16180316a82b5aba1464.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/A20/20260817-16180426a82b5ac28fbd.jpg"
-      ],
-      "url": "https://www.astop.co.jp/zone/en/caselist/A20.html"
-    },
-    {
       "id": "A-21",
       "code": "A21",
       "number": 21,
@@ -2207,9 +2176,9 @@
       "code": "A76",
       "number": 76,
       "letter": "A",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "categories": [
-        "FIGURES",
+        "フィギュア",
         "CHARACTER GOODS",
         "FIGURES",
         "IDOL GOODS",
@@ -2222,15 +2191,15 @@
         "フィギュア"
       ],
       "tags": [
-        "K-ON!",
-        "Re:ZERO -Starting Life in Another World-"
+        "Re:ゼロから始める異世界生活",
+        "けいおん"
       ],
       "title": "K-On!, Re:Zero",
       "caption": "Azusa Nakano, Mio Akiyama, Yui Hirasawa, Rem",
       "images": [
-        "https://astop-webapp.sakura.ne.jp/image/css/2/A76/20261230-13164906b3485b111417.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/A76/20261230-13164916b3485b19c8ff.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/A76/20261230-13165026b3485b2c7fac.jpg"
+        "https://astop-webapp.sakura.ne.jp/image/css/2/A76/20270101-12112006b371958e9f5e.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/A76/20270101-12112116b371959e987a.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/A76/20270101-12112226b37195a801dd.jpg"
       ],
       "url": "https://www.astop.co.jp/zone/en/caselist/A76.html"
     },
@@ -2952,9 +2921,9 @@
       "code": "B15",
       "number": 15,
       "letter": "B",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "categories": [
-        "フィギュア",
+        "FIGURES",
         "CHARACTER GOODS",
         "FIGURES",
         "IDOL GOODS",
@@ -2967,9 +2936,9 @@
         "フィギュア"
       ],
       "tags": [
-        "カービィ",
-        "クレヨンしんちゃん",
-        "スーパーマリオブラザーズ"
+        "Crayon Shin-chan",
+        "Kirby",
+        "Super Mario Bros."
       ],
       "title": "Cube My room ①",
       "caption": "Mario, Luigi, Peach, Bowser, Wario, Sakura Miku, Hachiware, Kirby, Doraemon, Mickey Mouse, Crayon Shin-chan",
@@ -5989,9 +5958,9 @@
       "code": "C02",
       "number": 2,
       "letter": "C",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "categories": [
-        "FIGURES",
+        "フィギュア",
         "CHARACTER GOODS",
         "FIGURES",
         "IDOL GOODS",
@@ -6004,16 +5973,16 @@
         "フィギュア"
       ],
       "tags": [
-        "Atre Card",
-        "K-ON!",
-        "ONE PIECE"
+        "アトレカード",
+        "けいおん",
+        "ワンピース"
       ],
       "title": "Jump Figures Kei-O Atre Card",
       "caption": "Luffy, Ace, Azusa, Atre Card",
       "images": [
-        "https://astop-webapp.sakura.ne.jp/image/css/2/C02/20261230-19100406b34d87c9fa7f.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/C02/20261230-19100616b34d87e3df49.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/C02/20261230-19100726b34d87fb6cdf.jpg"
+        "https://astop-webapp.sakura.ne.jp/image/css/2/C02/20270101-12091806b3718de5dfb0.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/C02/20270101-12091816b3718def2861.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/C02/20270101-12091926b3718df8cc7f.jpg"
       ],
       "url": "https://www.astop.co.jp/zone/en/caselist/C02.html"
     },
@@ -6054,7 +6023,7 @@
       "code": "C04",
       "number": 4,
       "letter": "C",
-      "date": "2026-12-27",
+      "date": "2027-01-01",
       "categories": [
         "FIGURES",
         "CHARACTER GOODS",
@@ -6073,12 +6042,12 @@
         "Hatsune Miku",
         "ONE PIECE"
       ],
-      "title": "Special Feature on Popular Figures",
+      "title": "Extremely rare Hatsune Miku now in stock!",
       "caption": "We sell premium figures, mainly featuring Hatsune Miku.",
       "images": [
-        "https://astop-webapp.sakura.ne.jp/image/css/2/C04/20261226-21240706b2fb1e7ee633.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/C04/20261226-21240816b2fb1e8a604b.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/C04/20261226-21241026b2fb1ea4cf93.jpg"
+        "https://astop-webapp.sakura.ne.jp/image/css/2/C04/20261231-19524306b3633fbe7f66.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/C04/20261231-19524516b3633fd77901.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/C04/20261231-19524726b3633ffde948.jpg"
       ],
       "url": "https://www.astop.co.jp/zone/en/caselist/C04.html"
     },
@@ -6886,7 +6855,7 @@
       "code": "C33",
       "number": 33,
       "letter": "C",
-      "date": "2026-08-13",
+      "date": "2027-01-01",
       "categories": [
         "FIGURES",
         "CHARACTER GOODS",
@@ -6907,9 +6876,9 @@
       "title": "Lucky Star, Kyoto Animation",
       "caption": "Konata Izumi, Kagami Hiiragi, Tsukasa Hiiragi, Madoka Kaname,",
       "images": [
-        "https://astop-webapp.sakura.ne.jp/image/css/2/C33/20260812-20233706a7c57b9dab03.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/C33/20260812-20233816a7c57ba14750.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/C33/20260812-20233826a7c57ba8ff46.jpg"
+        "https://astop-webapp.sakura.ne.jp/image/css/2/C33/20261231-22574206b365f5689d9f.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/C33/20261231-22574316b365f5724059.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/C33/20261231-22574326b365f57e782e.jpg"
       ],
       "url": "https://www.astop.co.jp/zone/en/caselist/C33.html"
     },
@@ -7110,7 +7079,7 @@
       "code": "C40",
       "number": 40,
       "letter": "C",
-      "date": "2026-08-13",
+      "date": "2027-01-01",
       "categories": [
         "FIGURES",
         "CHARACTER GOODS",
@@ -7132,9 +7101,9 @@
       "title": "Lucky Star and other figures",
       "caption": "Konata Izumi, Kagami Hiiragi, Kanade Tachibana, Itasha Miniature Cars",
       "images": [
-        "https://astop-webapp.sakura.ne.jp/image/css/2/C40/20260812-20240306a7c57d3b651f.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/C40/20260812-20240316a7c57d3dcc92.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/C40/20260812-20240426a7c57d46410b.jpg"
+        "https://astop-webapp.sakura.ne.jp/image/css/2/C40/20261231-22575906b365f676ae71.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/C40/20261231-22575916b365f679524e.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/C40/20261231-22575926b365f67eef5f.jpg"
       ],
       "url": "https://www.astop.co.jp/zone/en/caselist/C40.html"
     },
@@ -7269,9 +7238,9 @@
       "code": "C51",
       "number": 51,
       "letter": "C",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "categories": [
-        "フィギュア",
+        "FIGURES",
         "CHARACTER GOODS",
         "FIGURES",
         "IDOL GOODS",
@@ -7288,8 +7257,8 @@
         "Dragon Ball",
         "Repaint"
       ],
-      "title": "Pokémon",
-      "caption": "Pokémon Eevee evolutions",
+      "title": "Dragon Ball Repaint",
+      "caption": "Dragon Ball repaint figures now on sale! All figures in this case are available for purchase.",
       "images": [
         "https://astop-webapp.sakura.ne.jp/image/css/2/C51/20261231-10344106b35b1316a060.jpg",
         "https://astop-webapp.sakura.ne.jp/image/css/2/C51/20261231-10344216b35b132751f7.jpg",
@@ -8465,7 +8434,7 @@
       "code": "C90",
       "number": 90,
       "letter": "C",
-      "date": "2026-12-06",
+      "date": "2027-01-01",
       "categories": [
         "FIGURES",
         "CHARACTER GOODS",
@@ -8487,11 +8456,11 @@
       "title": "K-On! Kyoto Animation",
       "caption": "Yui Hirasawa, Mio Akiyama, Tsumugi Kotobuki, Ritsu Tainaka, Azusa Nakano, Eru Chitanda (Kyoto Animation)",
       "images": [
-        "https://astop-webapp.sakura.ne.jp/image/css/2/C90/20261205-20402406b13f828dba6a.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/C90/20261205-20402516b13f82910194.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/C90/20261205-20402626b13f82a0f63a.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/C90/20261205-20402736b13f82b0a736.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/C90/20261205-20402746b13f82b4fb0e.jpg"
+        "https://astop-webapp.sakura.ne.jp/image/css/2/C90/20261231-22582506b365f8187ae8.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/C90/20261231-22582516b365f81af635.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/C90/20261231-22582526b365f81d63b8.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/C90/20261231-22582636b365f8239bc9.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/C90/20261231-22582646b365f8260ff9.jpg"
       ],
       "url": "https://www.astop.co.jp/zone/en/caselist/C90.html"
     },
@@ -8627,9 +8596,9 @@
       "code": "C115",
       "number": 115,
       "letter": "C",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "categories": [
-        "フィギュア",
+        "FIGURES",
         "CHARACTER GOODS",
         "FIGURES",
         "IDOL GOODS",
@@ -8642,9 +8611,9 @@
         "フィギュア"
       ],
       "tags": [
-        "ドラえもん",
-        "推しの子",
-        "星のカービィ"
+        "Doraemon",
+        "Kirby",
+        "Oshi no Ko"
       ],
       "title": "Cube My room ③",
       "caption": "Oshi no Ko, Kirby, Doraemon, Hatsune Miku",
@@ -9984,9 +9953,9 @@
       "code": "E34",
       "number": 34,
       "letter": "E",
-      "date": "2026-08-12",
+      "date": "2027-01-01",
       "categories": [
-        "FIGURES",
+        "フィギュア",
         "CHARACTER GOODS",
         "FIGURES",
         "IDOL GOODS",
@@ -9999,14 +9968,14 @@
         "フィギュア"
       ],
       "tags": [
-        "Hololive"
+        "Re:ゼロから始める異世界生活"
       ],
       "title": "Hololive",
       "caption": "Relax time Subaru Noodle Stopper Shishiro Botan Hanging Figure Suisei, Flare, Koyori, Noel Lying Down Mascot \"Chonmageya\"",
       "images": [
-        "https://astop-webapp.sakura.ne.jp/image/css/2/E34/20260811-15033506a7abb3761c4d.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/E34/20260811-15033516a7abb37e1871.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/E34/20260811-15033626a7abb38aba20.jpg"
+        "https://astop-webapp.sakura.ne.jp/image/css/2/E34/20270101-09155806b36f03e55b09.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/E34/20270101-09155816b36f03ea5878.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/E34/20270101-09160026b36f0401450d.jpg"
       ],
       "url": "https://www.astop.co.jp/zone/en/caselist/E34.html"
     },
@@ -10110,9 +10079,9 @@
       "code": "E38",
       "number": 38,
       "letter": "E",
-      "date": "2026-09-18",
+      "date": "2027-01-01",
       "categories": [
-        "STUFFED TOYS",
+        "フィギュア",
         "CHARACTER GOODS",
         "FIGURES",
         "IDOL GOODS",
@@ -10125,14 +10094,14 @@
         "フィギュア"
       ],
       "tags": [
-        "Hololive"
+        "Re:ゼロから始める異世界生活"
       ],
       "title": "Hololive",
       "caption": "Relax time Yukihana Lamy hanging figure featuring Laplace Darkness, Takamine Rui, Shishiro Botan, Yukihana Lamy, Aki Rosenthal, Natsuiro Matsuri, Himemori Luna \"Chonmageya\"",
       "images": [
-        "https://astop-webapp.sakura.ne.jp/image/css/2/E38/20260917-23241306aabf80dd87db.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/E38/20260917-23241416aabf80e2ac9c.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/E38/20260917-23241426aabf80eabba5.jpg"
+        "https://astop-webapp.sakura.ne.jp/image/css/2/E38/20270101-09140506b36efcdbb189.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/E38/20270101-09140716b36efcf0ed2f.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/E38/20270101-09140826b36efd0ed25e.jpg"
       ],
       "url": "https://www.astop.co.jp/zone/en/caselist/E38.html"
     },
@@ -10172,9 +10141,9 @@
       "code": "E40",
       "number": 40,
       "letter": "E",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "categories": [
-        "FIGURES",
+        "フィギュア",
         "CHARACTER GOODS",
         "FIGURES",
         "IDOL GOODS",
@@ -10187,16 +10156,16 @@
         "フィギュア"
       ],
       "tags": [
-        "My Favorite Child",
-        "NOD",
-        "Witch's Journey"
+        "NIKKE",
+        "推しの子",
+        "魔女の旅たび"
       ],
       "title": "Beautiful girl figure",
       "caption": "Elaina, Arima Kana, Ruby,",
       "images": [
-        "https://astop-webapp.sakura.ne.jp/image/css/2/E40/20261230-19081806b34d8125bbcc.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/E40/20261230-19081916b34d813cb06d.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/E40/20261230-19082126b34d815382f0.jpg"
+        "https://astop-webapp.sakura.ne.jp/image/css/2/E40/20270101-12101906b37191b482e3.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/E40/20270101-12101916b37191bd8cec.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/E40/20270101-12102126b37191dac74f.jpg"
       ],
       "url": "https://www.astop.co.jp/zone/en/caselist/E40.html"
     },
@@ -10235,7 +10204,7 @@
       "code": "E42",
       "number": 42,
       "letter": "E",
-      "date": "2026-12-06",
+      "date": "2027-01-01",
       "categories": [
         "FIGURES",
         "CHARACTER GOODS",
@@ -10256,9 +10225,9 @@
       "title": "ONE PIECE     BLEACH",
       "caption": "ONE PIECE - Ichigo Kurosaki (BLEACH, Weekly Shonen Jump)",
       "images": [
-        "https://astop-webapp.sakura.ne.jp/image/css/2/E42/20261205-20322806b13f64c9eaa7.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/E42/20261205-20322916b13f64d62008.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/E42/20261205-20323026b13f64e30771.jpg"
+        "https://astop-webapp.sakura.ne.jp/image/css/2/E42/20261231-23010506b366021400cb.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/E42/20261231-23010516b366021dc331.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/E42/20261231-23010726b36602388673.jpg"
       ],
       "url": "https://www.astop.co.jp/zone/en/caselist/E42.html"
     },
@@ -12601,7 +12570,7 @@
       "code": "F38",
       "number": 38,
       "letter": "F",
-      "date": "2026-12-06",
+      "date": "2027-01-01",
       "categories": [
         "FIGURES",
         "CHARACTER GOODS",
@@ -12621,9 +12590,9 @@
       "title": "K-On! Kyoto Animation",
       "caption": "Yui Hirasawa, Mio Akiyama, Azusa Nakano, Tsumugi Kotobuki, Ritsu Tainaka, Kyoto Animation, school bag",
       "images": [
-        "https://astop-webapp.sakura.ne.jp/image/css/2/F38/20261205-20343706b13f6cdccdbe.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/F38/20261205-20343716b13f6cdf32c3.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/F38/20261205-20343826b13f6ce82463.jpg"
+        "https://astop-webapp.sakura.ne.jp/image/css/2/F38/20261231-23000606b365fe6e5a08.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/F38/20261231-23000716b365fe722883.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/F38/20261231-23000726b365fe750464.jpg"
       ],
       "url": "https://www.astop.co.jp/zone/en/caselist/F38.html"
     },
@@ -14719,9 +14688,9 @@
       "code": "F139",
       "number": 139,
       "letter": "F",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "categories": [
-        "フィギュア",
+        "FIGURES",
         "CHARACTER GOODS",
         "FIGURES",
         "IDOL GOODS",
@@ -14735,11 +14704,11 @@
       ],
       "tags": [
         "Funism",
-        "ピカチュウ＆フレンズ",
-        "ポケモン"
+        "Pikachu & Friends",
+        "Pokémon"
       ],
-      "title": "Dragon Ball",
-      "caption": "The exhibition features a battle-damaged Goku, along with Vegeta, Gohan, Gogeta, and others.",
+      "title": "Pikachu & Friends",
+      "caption": "Funism's \"Pikachu & Friends\" series is now on sale! All figures in the display case are available for purchase.",
       "images": [
         "https://astop-webapp.sakura.ne.jp/image/css/2/F139/20261231-10351406b35b15242d53.jpg",
         "https://astop-webapp.sakura.ne.jp/image/css/2/F139/20261231-10351516b35b15315e5a.jpg",
@@ -14842,9 +14811,9 @@
       "code": "F143",
       "number": 143,
       "letter": "F",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "categories": [
-        "フィギュア",
+        "FIGURES",
         "CHARACTER GOODS",
         "FIGURES",
         "IDOL GOODS",
@@ -14857,12 +14826,12 @@
         "フィギュア"
       ],
       "tags": [
+        "Eevee Series",
         "Funism",
-        "イーブイシリーズ",
-        "ポケモン"
+        "Pokémon"
       ],
-      "title": "Dragon Ball",
-      "caption": "The exhibit features Super Saiyan 3 Goku as the main character, along with Vegeta, Gogeta, and others.",
+      "title": "Eevee series",
+      "caption": "Funism's \"Eevee Series\" is now on sale! Eevee and its evolutions. All figures in the display case are available for purchase.",
       "images": [
         "https://astop-webapp.sakura.ne.jp/image/css/2/F143/20261231-10354606b35b172b9d86.jpg",
         "https://astop-webapp.sakura.ne.jp/image/css/2/F143/20261231-10354716b35b173be53f.jpg",
@@ -15160,7 +15129,7 @@
       "code": "G07",
       "number": 7,
       "letter": "G",
-      "date": "2026-12-06",
+      "date": "2027-01-01",
       "categories": [
         "CHARACTER GOODS",
         "CHARACTER GOODS",
@@ -15181,9 +15150,9 @@
       "title": "Lucky Star One Piece",
       "caption": "Lucky Star merchandise cushion",
       "images": [
-        "https://astop-webapp.sakura.ne.jp/image/css/2/G07/20261205-20335906b13f6a78f147.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/G07/20261205-20335916b13f6a7b392e.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/G07/20261205-20335926b13f6a7da9cc.jpg"
+        "https://astop-webapp.sakura.ne.jp/image/css/2/G07/20261231-22593506b365fc7cc2f6.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/G07/20261231-22593516b365fc7f3f74.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/G07/20261231-22593626b365fc891c8c.jpg"
       ],
       "url": "https://www.astop.co.jp/zone/en/caselist/G07.html"
     },
@@ -15192,9 +15161,9 @@
       "code": "G08",
       "number": 8,
       "letter": "G",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "categories": [
-        "FIGURES",
+        "フィギュア",
         "CHARACTER GOODS",
         "FIGURES",
         "IDOL GOODS",
@@ -15207,14 +15176,14 @@
         "フィギュア"
       ],
       "tags": [
-        "Puella Magi Madoka Magica"
+        "魔法少女まどか☆マギカ"
       ],
       "title": "Madoka Magica",
       "caption": "Madoka, Homura, Mami, Sayaka, Kyoko",
       "images": [
-        "https://astop-webapp.sakura.ne.jp/image/css/2/G08/20261230-19103406b34d89aa265e.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/G08/20261230-19103516b34d89b1d5ef.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/G08/20261230-19103526b34d89baa8b7.jpg"
+        "https://astop-webapp.sakura.ne.jp/image/css/2/G08/20270101-12100106b3719091ee69.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/G08/20270101-12100216b37190a17c12.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/G08/20270101-12100226b37190aa5361.jpg"
       ],
       "url": "https://www.astop.co.jp/zone/en/caselist/G08.html"
     },
@@ -16202,38 +16171,6 @@
         "https://astop-webapp.sakura.ne.jp/image/css/2/H27/20260519-18253016a0c2c8a1305a.jpg"
       ],
       "url": "https://www.astop.co.jp/zone/en/caselist/H27.html"
-    },
-    {
-      "id": "H-28",
-      "code": "H28",
-      "number": 28,
-      "letter": "H",
-      "date": "2026-05-25",
-      "categories": [
-        "FIGURES",
-        "CHARACTER GOODS",
-        "FIGURES",
-        "IDOL GOODS",
-        "MINIATURE CAR",
-        "Others",
-        "SOFT VYNIL FIGURE",
-        "STUFFED TOYS",
-        "Trading Card Game/TCG",
-        "VIDEO GAME CONSOLE/VIDEO GAME SOFTWARE",
-        "フィギュア"
-      ],
-      "tags": [
-        "Demon slayer",
-        "NARUTO"
-      ],
-      "title": "Demon Slayer & Naruto",
-      "caption": "Luminasta Shinobu Kocho MAXIMATIC Doma Rasengan Effect Light \"Chonmageya\"",
-      "images": [
-        "https://astop-webapp.sakura.ne.jp/image/css/2/H28/20260524-16441406a12ac4e48dfb.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/H28/20260524-16441516a12ac4f2b474.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/H28/20260524-16441526a12ac4fa6f18.jpg"
-      ],
-      "url": "https://www.astop.co.jp/zone/en/caselist/H28.html"
     },
     {
       "id": "H-29",
@@ -23671,9 +23608,9 @@
       "code": "O40",
       "number": 40,
       "letter": "O",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "categories": [
-        "フィギュア",
+        "FIGURES",
         "CHARACTER GOODS",
         "FIGURES",
         "IDOL GOODS",
@@ -23686,9 +23623,9 @@
         "フィギュア"
       ],
       "tags": [
-        "ウマ娘　オグリキャップ",
-        "だがしかし",
-        "よふかしのうた"
+        "But",
+        "Night Owl Song",
+        "Uma Musume Oguri Cap"
       ],
       "title": "Prize Figures",
       "caption": "Persona 5 Joker, Code Geass: C.C., Rei Ayanami, Chinatsu Kano, Hina Chono, Himiko Toga, My Hero Academia, Ruri Hoshino, Dragon Ball, Cardcaptor Sakura, Call of the Night, Dagashi Kashi, Uma Musume",
@@ -25857,9 +25794,9 @@
       "code": "P94",
       "number": 94,
       "letter": "P",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "categories": [
-        "FIGURES",
+        "フィギュア",
         "CHARACTER GOODS",
         "FIGURES",
         "IDOL GOODS",
@@ -25872,14 +25809,14 @@
         "フィギュア"
       ],
       "tags": [
-        "That Time I Got Reincarnated as a Slime"
+        "転生したらスライムだった件"
       ],
       "title": "That Time I Got Reincarnated as a Slime",
       "caption": "Rimuru Tempest, Diablo,",
       "images": [
-        "https://astop-webapp.sakura.ne.jp/image/css/2/P94/20261230-13170206b3485bebae96.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/P94/20261230-13170316b3485bf55ebe.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/P94/20261230-13170526b3485c12c278.jpg"
+        "https://astop-webapp.sakura.ne.jp/image/css/2/P94/20270101-12115106b37197726ff6.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/P94/20270101-12115216b37197861aac.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/P94/20270101-12115326b371979e9d11.jpg"
       ],
       "url": "https://www.astop.co.jp/zone/en/caselist/P94.html"
     },
@@ -28415,37 +28352,6 @@
         "https://astop-webapp.sakura.ne.jp/image/css/2/R59/20260122-16124726971cdefbe93c.jpg"
       ],
       "url": "https://www.astop.co.jp/zone/en/caselist/R59.html"
-    },
-    {
-      "id": "R-60",
-      "code": "R60",
-      "number": 60,
-      "letter": "R",
-      "date": "2026-03-09",
-      "categories": [
-        "FIGURES",
-        "CHARACTER GOODS",
-        "FIGURES",
-        "IDOL GOODS",
-        "MINIATURE CAR",
-        "Others",
-        "SOFT VYNIL FIGURE",
-        "STUFFED TOYS",
-        "Trading Card Game/TCG",
-        "VIDEO GAME CONSOLE/VIDEO GAME SOFTWARE",
-        "フィギュア"
-      ],
-      "tags": [
-        "ONE PIECE"
-      ],
-      "title": "one piece",
-      "caption": "KING OF ARTIST Luffy, Bonnie BATTLE RECORD COLLECTION Luffy \"Chomage Shop\"",
-      "images": [
-        "https://astop-webapp.sakura.ne.jp/image/css/2/R60/20260308-170025069ad2c998ff5e.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/R60/20260308-170026169ad2c9a42856.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/R60/20260308-170026269ad2c9abe0d3.jpg"
-      ],
-      "url": "https://www.astop.co.jp/zone/en/caselist/R60.html"
     },
     {
       "id": "R-61",
@@ -33677,7 +33583,7 @@
       "code": "W86",
       "number": 86,
       "letter": "W",
-      "date": "2026-07-31",
+      "date": "2027-01-01",
       "categories": [
         "FIGURES",
         "CHARACTER GOODS",
@@ -33699,12 +33605,12 @@
       "title": "Higurashi When They Cry, Ghost in the Shell,",
       "caption": "Rena Ryugu, Mion Sonozaki, Levi Hanyuu, Hatsune Miku, Eva, JoJo",
       "images": [
-        "https://astop-webapp.sakura.ne.jp/image/css/2/W86/20260730-19050606a6b21d2edfc2.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/W86/20260730-19050716a6b21d32143f.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/W86/20260730-19050726a6b21d3cc05c.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/W86/20260730-19050836a6b21d451d76.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/W86/20260730-19050846a6b21d4ce441.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/W86/20260730-19050956a6b21d556b62.jpg"
+        "https://astop-webapp.sakura.ne.jp/image/css/2/W86/20261231-23014806b36604c696b4.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/W86/20261231-23014816b36604cbe1a4.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/W86/20261231-23014926b36604d17f72.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/W86/20261231-23014936b36604d3ec19.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/W86/20261231-23014946b36604d967bf.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/W86/20261231-23015056b36604e30377.jpg"
       ],
       "url": "https://www.astop.co.jp/zone/en/caselist/W86.html"
     },
@@ -35251,9 +35157,9 @@
       "code": "X43",
       "number": 43,
       "letter": "X",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "categories": [
-        "FIGURES",
+        "フィギュア",
         "CHARACTER GOODS",
         "FIGURES",
         "IDOL GOODS",
@@ -35266,14 +35172,14 @@
         "フィギュア"
       ],
       "tags": [
-        "Rascal Does Not Dream of Bunny Girl Senpai"
+        "青春ブタ野郎はバニーガール先輩の夢を見な"
       ],
       "title": "Sakurajima Mai Enoden ver.",
       "caption": "Sakurajima Mai's Enoden Railway Crossing Diorama Set",
       "images": [
-        "https://astop-webapp.sakura.ne.jp/image/css/2/X43/20261230-19105606b34d8b0d48df.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/X43/20261230-19105716b34d8b1d6ed7.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/X43/20261230-19105826b34d8b2b6b69.jpg"
+        "https://astop-webapp.sakura.ne.jp/image/css/2/X43/20270101-12121206b37198c08080.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/X43/20270101-12121216b37198c2e0d5.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/X43/20270101-12121226b37198cd388a.jpg"
       ],
       "url": "https://www.astop.co.jp/zone/en/caselist/X43.html"
     },
@@ -35282,9 +35188,9 @@
       "code": "X44",
       "number": 44,
       "letter": "X",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "categories": [
-        "FIGURES",
+        "フィギュア",
         "CHARACTER GOODS",
         "FIGURES",
         "IDOL GOODS",
@@ -35297,14 +35203,14 @@
         "フィギュア"
       ],
       "tags": [
-        "Uma Musume"
+        "ウマ娘"
       ],
       "title": "Uma Musume",
       "caption": "Uma Musume figures, merchandise",
       "images": [
-        "https://astop-webapp.sakura.ne.jp/image/css/2/X44/20261230-19124006b34d918d1853.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/X44/20261230-19124216b34d91a9fc17.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/X44/20261230-19124426b34d91cd3109.jpg"
+        "https://astop-webapp.sakura.ne.jp/image/css/2/X44/20270101-12132206b3719d2f32a7.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/X44/20270101-12132316b3719d3241d9.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/X44/20270101-12132326b3719d348506.jpg"
       ],
       "url": "https://www.astop.co.jp/zone/en/caselist/X44.html"
     },
@@ -35313,9 +35219,9 @@
       "code": "X45",
       "number": 45,
       "letter": "X",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "categories": [
-        "FIGURES",
+        "フィギュア",
         "CHARACTER GOODS",
         "FIGURES",
         "IDOL GOODS",
@@ -35328,14 +35234,13 @@
         "フィギュア"
       ],
       "tags": [
-        "Hatsune Miku"
+        "初音ミク"
       ],
       "title": "Hatsune Miku",
       "caption": "Snow Miku",
       "images": [
-        "https://astop-webapp.sakura.ne.jp/image/css/2/X45/20261230-22443906b350ac72fad3.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/X45/20261230-22444116b350ac98dc36.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/X45/20261230-22444326b350acb671a5.jpg"
+        "https://astop-webapp.sakura.ne.jp/image/css/2/X45/20270101-12125906b3719bb749e8.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/X45/20270101-12125916b3719bb9b767.jpg"
       ],
       "url": "https://www.astop.co.jp/zone/en/caselist/X45.html"
     },
@@ -35344,9 +35249,9 @@
       "code": "X46",
       "number": 46,
       "letter": "X",
-      "date": "2026-12-29",
+      "date": "2027-01-01",
       "categories": [
-        "FIGURES",
+        "フィギュア",
         "CHARACTER GOODS",
         "FIGURES",
         "IDOL GOODS",
@@ -35359,14 +35264,14 @@
         "フィギュア"
       ],
       "tags": [
-        "Rascal Does Not Dream of Bunny Girl Senpai"
+        "青春ブタ野郎はバニーガール先輩の夢を見な"
       ],
       "title": "Mai Sakurajima wedding dress",
       "caption": "Mai Sakurajima",
       "images": [
-        "https://astop-webapp.sakura.ne.jp/image/css/2/X46/20261228-20111906b3243d77d505.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/X46/20261228-20111916b3243d7a902d.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/X46/20261228-20111926b3243d7d4dca.jpg"
+        "https://astop-webapp.sakura.ne.jp/image/css/2/X46/20270101-12110206b371946c3848.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/X46/20270101-12110216b371946f13a0.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/X46/20270101-12110326b371947bd1d3.jpg"
       ],
       "url": "https://www.astop.co.jp/zone/en/caselist/X46.html"
     },
@@ -36040,7 +35945,7 @@
       "code": "Y52",
       "number": 52,
       "letter": "Y",
-      "date": "2026-12-06",
+      "date": "2027-01-01",
       "categories": [
         "FIGURES",
         "CHARACTER GOODS",
@@ -36061,9 +35966,9 @@
       "title": "K-On! Kyoto Animation",
       "caption": "K-On! Yui Hirasawa, Mio Akiyama, Tsumugi Kotobuki, Ritsu Tainaka, Azusa Nakano, Xmas",
       "images": [
-        "https://astop-webapp.sakura.ne.jp/image/css/2/Y52/20261205-20365706b13f7594891c.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/Y52/20261205-20365716b13f7599d9fb.jpg",
-        "https://astop-webapp.sakura.ne.jp/image/css/2/Y52/20261205-20365826b13f75a3446d.jpg"
+        "https://astop-webapp.sakura.ne.jp/image/css/2/Y52/20261231-23004006b366008c0068.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/Y52/20261231-23004116b3660095fec0.jpg",
+        "https://astop-webapp.sakura.ne.jp/image/css/2/Y52/20261231-23004126b366009bc12b.jpg"
       ],
       "url": "https://www.astop.co.jp/zone/en/caselist/Y52.html"
     },
@@ -36161,7 +36066,6 @@
     "Assassination Classroom",
     "Asuka",
     "Atelier of Witch Hat",
-    "Atre Card",
     "Attack on Titan",
     "Attack on Titan 3D Maneuver Gear Special Figure",
     "Attack on Titan Premium Figure Mikasa",
@@ -36201,6 +36105,7 @@
     "Bound Hanako-kun",
     "Bruce Lee",
     "Bungo Stray Dogs",
+    "But",
     "Button badges",
     "CLANNAD",
     "CRYBABY",
@@ -36282,6 +36187,7 @@
     "ELDEN RING",
     "EXCEED MODEL ZAKU HE",
     "Eel Dog",
+    "Eevee Series",
     "Ener",
     "Eromanga Sensei",
     "Evangelion",
@@ -36340,7 +36246,6 @@
     "Ghost in the Shell",
     "Ghost of Tsushima",
     "Gil",
-    "Gill",
     "Gintama",
     "Girls und Panzer",
     "Goblin Slayer",
@@ -36546,6 +36451,7 @@
     "NANA",
     "NARUTO",
     "NEEDY GIRL OVERDOSE",
+    "NIKKE",
     "NIKKIE, the goddess of victory",
     "NOD",
     "Nami",
@@ -36560,6 +36466,7 @@
     "Nico Robin",
     "NieR:Automata",
     "Nier Automata",
+    "Night Owl Song",
     "Night Song",
     "Nightmare Jack",
     "Nikon",
@@ -36592,6 +36499,7 @@
     "PicoMaru Honpo",
     "Pigmon",
     "Pikachu",
+    "Pikachu & Friends",
     "Pikachu (Nintendo 64)",
     "Pikmin",
     "PocketStation",
@@ -36617,12 +36525,12 @@
     "Ranking of Kings",
     "Ranma 1/2",
     "Ranma ½",
-    "Rascal Does Not Dream of Bunny Girl Senpai",
     "Rascal Does Not Dream of Bunny Girl Senpai series",
     "Rascal the Raccoon",
     "Re-ment",
     "Re:ZERO -Starting Life in Another World-",
     "Re:Zero − Starting Life in Another World",
+    "Re:ゼロから始める異世界生活",
     "Record of Lodoss War",
     "Repaint",
     "Rilakkuma",
@@ -36759,6 +36667,7 @@
     "Ultra Seven",
     "Ultraman",
     "Uma Musume",
+    "Uma Musume Oguri Cap",
     "Uma Musume Pretty Derby",
     "Umihara Kawase",
     "Urusei Yatsura",
@@ -36780,7 +36689,6 @@
     "Weathering with You",
     "Welcome to Hazbin Hotel",
     "What if a manager read a book by Drucker?",
-    "Witch's Journey",
     "WonderSwan",
     "World Collectable Figures",
     "World Collectible Figures",
@@ -36829,20 +36737,18 @@
     "silent hill",
     "strap",
     "the avengers",
-    "だがしかし",
-    "よふかしのうた",
-    "イーブイシリーズ",
-    "ウマ娘　オグリキャップ",
-    "カービィ",
-    "クレヨンしんちゃん",
-    "スーパーマリオブラザーズ",
-    "ドラえもん",
-    "ピカチュウ＆フレンズ",
-    "ポケモン",
+    "けいおん",
+    "アトレカード",
+    "ウマ娘",
+    "ワンピース",
+    "初音ミク",
     "推しの子",
-    "星のカービィ"
+    "転生したらスライムだった件",
+    "青春ブタ野郎はバニーガール先輩の夢を見な",
+    "魔女の旅たび",
+    "魔法少女まどか☆マギカ"
   ],
-  "scraped_at": "2026-12-31 04:49:55",
-  "total_cases": 1131,
-  "total_images": 3346
+  "scraped_at": "2027-01-01 05:06:16",
+  "total_cases": 1128,
+  "total_images": 3336
 }
